@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarHub E-commerce Website</title>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header">
+    <div id="menu-btn" class="fas fa-bars"></div>
+
+    <a href="#" class="logo"><span>Car</span>Hub</a>
+
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#vehicles">Vehicles</a>
+      <a href="#services">Services</a>
+      <a href="#featured">Featured</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div id="login-btn">
+      <button class="btn">Login</button>
+      <i class="far fa-user"></i>
+    </div>
+  </header>
+
+  <!-- Login Form -->
+  <div class="login-form-container">
+    <span id="close-login-form" class="fas fa-times"></span>
+
+    <form action="">
+      <h3>User Login</h3>
+      <input type="email" placeholder="Email" class="box" />
+      <input type="password" placeholder="Password" class="box" />
+      <p>Forgot your password? <a href="#">Click here</a></p>
+      <input type="submit" value="Login Now" class="btn" />
+      <p>Or login with</p>
+      <div class="buttons">
+        <a href="#" class="btn">Google</a>
+        <a href="#" class="btn">Facebook</a>
+      </div>
+      <p>Don't have an account? <a href="#">Create one</a></p>
+    </form>
+  </div>
+
+  <!-- Home Section -->
+  <section class="home" id="home">
+    <h1 class="home-parallax" data-speed="-2">Find your car</h1>
+    <img class="home-parallax" data-speed="5" src="image/cover photo.jpg" alt="">
+    <a href="#" class="btn home-parallax" data-speed="7">Explore Cars</a>
+  </section>
+
+  <!-- Icons Section -->
+  <section class="icons-container">
+    <div class="icons">
+      <i class="fas fa-home"></i>
+      <div class="content">
+        <h3>150+</h3>
+        <p>Branches</p>
+      </div>
+    </div>
+
+    <div class="icons">
+      <i class="fas fa-car"></i>
+      <div class="content">
+        <h3>4770+</h3>
+        <p>Cars Sold</p>
+      </div>
+    </div>
+
+    <div class="icons">
+      <i class="fas fa-users"></i>
+      <div class="content">
+        <h3>590+</h3>
+        <p>Happy Clients</p>
+      </div>
+    </div>
+
+    <div class="icons">
+      <i class="fas fa-car-side"></i>
+      <div class="content">
+        <h3>890+</h3>
+        <p>New Cars</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vehicles Section -->
+  <section class="vehicles" id="vehicles">
+    <h1 class="heading">Popular <span>Vehicles</span></h1>
+
+    <div class="swiper vehicles-slider">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide box">
+          <img src="image/001 (3).jpg" alt="">
+          <div class="content">
+            <h3>New Model</h3>
+            <div class="price"><span>Price:</span> $75,000/-</div>
+            <p>
+              New <span class="fas fa-circle"></span> 2021
+              <span class="fas fa-circle"></span> Automatic
+              <span class="fas fa-circle"></span> Petrol
+              <span class="fas fa-circle"></span> 183mph
+            </p>
+            <a href="#" class="btn">Check Out</a>
+          </div>
+        </div>
+
+        <div class="swiper-slide box">
+          <img src="image/001 (5).jpg" alt="">
+          <div class="content">
+            <h3>New Model</h3>
+            <div class="price"><span>Price:</span> $65,000/-</div>
+            <p>
+              New <span class="fas fa-circle"></span> 2025
+              <span class="fas fa-circle"></span> Automatic
+              <span class="fas fa-circle"></span> Petrol
+              <span class="fas fa-circle"></span> 200mph
+            </p>
+            <a href="#" class="btn">Check Out</a>
+          </div>
+        </div>
+
+        <!-- Add more vehicles as needed -->
+      </div>
+
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <h1 class="heading">Our <span>Services</span></h1>
+
+    <div class="box-container">
+      <div class="box">
+        <i class="fas fa-car"></i>
+        <h3>Car Selling</h3>
+        <p>Experience reliability, comfort, and style in one ride with this well-maintained car that’s ready to hit the road.
+</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-tools"></i>
+        <h3>Parts Repair</h3>
+        <p>Restore your vehicle’s performance and reliability with high-quality parts and expert repair service.
+</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-car-crash"></i>
+        <h3>Car Insurance</h3>
+        <p>Protect your vehicle and peace of mind with comprehensive car insurance you can trust.
+</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-car-battery"></i>
+        <h3>Battery Replacement</h3>
+        <p>Power up your drive with a reliable battery replacement that keeps your car running smoothly.
+</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-gas-pump"></i>
+        <h3>Oil Change</h3>
+        <p>Keep your engine running strong and efficient with a quick, professional oil change.
+</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-headset"></i>
+        <h3>24/7 Support</h3>
+        <p>Get peace of mind with our reliable 24/7 support, always ready whenever you need assistance.
+</p>
+        <a href="#" class="btn">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Cars Section -->
+  <section class="featured" id="featured">
+    <h1 class="heading"><span>Featured</span> Cars</h1>
+
+    <div class="swiper featured-slider">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide box">
+          <img src="image/001 (12).jpg" alt="">
+          <h3>New Model</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">$60,000/-</div>
+          <a href="#" class="btn">Check Out</a>
+        </div>
+
+        <div class="swiper-slide box">
+          <img src="image/001 (6).jpg" alt="">
+          <h3>New Model</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">$55,000/-</div>
+          <a href="#" class="btn">Check Out</a>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter">
+    <h3>Subscribe for Latest Updates</h3>
+    <p>Stay informed and ahead—subscribe now to receive the latest news, offers, and updates straight to your inbox.
+</p>
+    <form action="">
+      <input type="email" placeholder="Enter your email" required>
+      <input type="submit" value="Subscribe" class="subscribe">
+    </form>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews" id="reviews">
+    <h1 class="heading">Client's <span>Reviews</span></h1>
+    <div class="swiper reviews-slider">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide box">
+          <img src="image/images.jpeg" alt="">
+          <div class="content">
+            <p>Our clients consistently praise our reliable service, attention to detail, and friendly support team. Many have shared how our dedication turned their car troubles into smooth, stress-free experiences. Their satisfaction and trust inspire us to keep delivering excellence every day.
+</p>
+            <h3>Noman Khan</h3>
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more reviews -->
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h1 class="heading"><span>Contact</span> Us</h1>
+    <div class="row">
+      <iframe class="map"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58418.12616241408!2d90.36767060223016!3d23.778281881437092!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c797a946ca8b%3A0x668464a40699a136!2sAsian%20Imports%20Limited!5e0!3m2!1sen!2sbd!4v1761811376773!5m2!1sen!2sbd" width="600" height="450" style="border:0;"
+        allowfullscreen=""
+        loading="lazy"></iframe>
+
+      <form action="">
+        <h3>Get in Touch</h3>
+        <input type="text" placeholder="Name" class="box" required>
+        <input type="email" placeholder="Email" class="box" required>
+        <input type="number" placeholder="Number" class="box">
+        <textarea placeholder="Message" class="box" cols="30" rows="10"></textarea>
+        <input type="submit" value="Send Message" class="btn">
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <section class="footer">
+    <div class="box-container">
+      <div class="box">
+        <h3>Our Branches</h3>
+        <a href="#"><i class="fas fa-map-marker-alt"></i> Dhaka</a>
+        <a href="#"><i class="fas fa-map-marker-alt"></i> Khulna</a>
+        <a href="#"><i class="fas fa-map-marker-alt"></i> Chittagong</a>
+        <a href="#"><i class="fas fa-map-marker-alt"></i> Sylhet</a>
+        <a href="#"><i class="fas fa-map-marker-alt"></i> Jashore</a>
+      </div>
+
+      <div class="box">
+        <h3>Quick Links</h3>
+        <a href="#"><i class="fas fa-arrow-right"></i> Home</a>
+        <a href="#"><i class="fas fa-arrow-right"></i> Vehicles</a>
+        <a href="#"><i class="fas fa-arrow-right"></i> Services</a>
+        <a href="#"><i class="fas fa-arrow-right"></i> Featured</a>
+        <a href="#"><i class="fas fa-arrow-right"></i> Reviews</a>
+        <a href="#"><i class="fas fa-arrow-right"></i> Contact</a>
+      </div>
+
+      <div class="box">
+        <h3>Contact Info</h3>
+        <a href="#"><i class="fas fa-phone"></i> +880 01611091234</a>
+        <a href="#"><i class="fas fa-phone"></i> +880 01712345678</a>
+        <a href="#"><i class="fas fa-envelope"></i> info@carhub.com</a>
+        <a href="#"><i class="fas fa-map-marker-alt"></i> Dhaka,Bangladesh</a>
+      </div>
+
+      <div class="box">
+        <h3>Follow Us</h3>
+        <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+        <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+        <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="#"><i class="fab fa-pinterest"></i> Pinterest</a>
+      </div>
+    </div>
+
+    <div class="credit">Created by <span>CarHub Team</span> | NWU,Khulna,Bangladesh!</div>
+  </section>
+
+  <!-- Swiper JS -->
+  <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
